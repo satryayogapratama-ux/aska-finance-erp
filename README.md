@@ -13,7 +13,7 @@
 
 ## 🏭 Overview
 
-ASKA is a full ERP platform managing the end-to-end operations of a manufacturing company — from daily production input to financial reporting for management. Built solo from scratch and deployed on a live VPS.
+ASKA is a full ERP platform managing end-to-end operations of a manufacturing company — from daily production input to financial reporting for management. Built solo from scratch and deployed on a live VPS.
 
 **Users:** Factory division heads, admin, finance, director, owner
 
@@ -24,8 +24,8 @@ ASKA is a full ERP platform managing the end-to-end operations of a manufacturin
 ### 📱 Mobile App (Division Input)
 - Daily attendance & production logging per division (SKT, SKM, TSG)
 - Outgoing carton confirmation & reporting
-- Raw material (TSG) stock in/out tracking
-- Excise stamp (pita cukai) management & return flow
+- Raw material stock in/out tracking
+- Excise stamp management & return flow
 - Sales order submission with Telegram approval flow
 
 ### 🖥️ Web Dashboard (Management & Finance)
@@ -34,13 +34,13 @@ ASKA is a full ERP platform managing the end-to-end operations of a manufacturin
 - Payroll management (per-piece & hourly workers)
 - Inventory & carton stock tracking
 - PDF invoice generation & Excel daily recap export
-- Real-time SSE broadcast — all actions update instantly across users
+- Real-time SSE broadcast across all connected users
 - Daily production targets with live progress tracking
 
 ### 🤖 Integrations
-- **Telegram Bot** — sales approval notifications sent to owner in real-time
-- **SSE (Server-Sent Events)** — live data sync across all connected users
-- **PDF & Excel export** — financial reports downloadable on demand
+- **Telegram Bot** — real-time approval notifications to owner
+- **SSE** — live data sync across all users
+- **PDF & Excel** — financial reports on demand
 
 ---
 
@@ -49,18 +49,17 @@ ASKA is a full ERP platform managing the end-to-end operations of a manufacturin
 ```
 Mobile Input (mobile.html)
         ↓
-   REST API (Node.js + Express)
+REST API (Node.js + Express)
         ↓
    MySQL Database
         ↓
-Web Dashboard (index.html) — Reports, Ledger, Management View
+Web Dashboard (index.html)
 ```
 
-- **Frontend:** Single-file HTML (vanilla JS, no framework)
+- **Frontend:** Vanilla HTML/CSS/JS
 - **Backend:** Node.js + Express
 - **Database:** MySQL
-- **Deployment:** Docker + Nginx on VPS (Linux)
-- **Domain:** askafinance.id
+- **Deployment:** Docker + Nginx on Linux VPS
 
 ---
 
@@ -70,24 +69,16 @@ Web Dashboard (index.html) — Reports, Ledger, Management View
 |--------|-------|-------------|
 | SKT Division | Kepala SKT | Attendance, production, carton output |
 | SKM Division | Kepala SKM | Attendance, hourly production |
-| TSG / Warehouse | Kepala Gudang | Raw material stock, approval gate |
+| Warehouse (TSG) | Kepala Gudang | Raw material stock, approval gate |
 | Admin | Admin | Excise stamps, sales, payroll |
 | Finance Dashboard | Owner, Direktur | P&L, Balance Sheet, Ledger, Stock |
-
----
-
-## 🚀 Deployment
-
-- Hosted on VPS `43.157.205.88`
-- Containerized with **Docker Compose**
-- Reverse proxied via **Nginx**
-- Domain: [askafinance.id](https://askafinance.id)
 
 ---
 
 ## 👨‍💻 Author
 
 **Satrya Yoga Pratama** — ERP Developer & Head of Finance
+
 - 🌐 [askafinance.id](https://askafinance.id)
-- 💼 [LinkedIn](www.linkedin.com/in/satryayp)
+- 💼 [linkedin.com/in/satryayp](https://linkedin.com/in/satryayp)
 - 📧 satryayogapratama@gmail.com
